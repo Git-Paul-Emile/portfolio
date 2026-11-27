@@ -116,7 +116,7 @@ export const PROJECTS: Project[] = [
       database: null,
     },
     highlights: ["Site vitrine", "Studio créatif", "Stratégie", "Mise en ligne"],
-    links: [{ label: "Eroïste", url: "https://eroiste-6vpi.vercel.app/" }],
+    links: [{ label: "Eroïste", url: "https://www.eroiste.com" }],
     cover: "/eroiste/Capture d'écran 2026-11-09 085346.png",
     screenshots: [
       "/eroiste/Capture d'écran 2026-11-09 085346.png",
@@ -316,7 +316,7 @@ export const PROJECTS: Project[] = [
       database: ["PostgreSQL (Supabase) via Prisma"],
     },
     highlights: ["React", "Socket.IO", "Mux", "Express"],
-    links: [{ label: "Feeti Play", url: "https://feet-play-front.vercel.app/" }],
+    links: [{ label: "Feeti Play", url: "https://www.feetiplay.com" }],
     cover: "/feetiplay/cover.png",
     screenshots: [
       "/feetiplay/screenshot-1.png",
@@ -480,7 +480,7 @@ export const PROJECTS: Project[] = [
       database: ["PostgreSQL (Supabase)", "Firebase / Firestore"],
     },
     highlights: ["React", "Node.js", "PostgreSQL", "QR Code"],
-    links: [{ label: "Feeti Ticket", url: "https://front-feeti.vercel.app/" }],
+    links: [{ label: "Feeti Ticket", url: "https://www.feetistore.com" }],
     cover: "/feetiticket/cover.png",
     screenshots: [
       "/feetiticket/screenshot-1.png",

@@ -178,19 +178,19 @@ export function Hero() {
               </span>
             </h1>
 
-            {/* Deux lignes de rôle : la seconde met l'accent en teal. */}
-            {/* Corps fluide sous `sm` : `clamp(min, 3.1vw, max)`. La ligne la
-                plus longue (« Architecte d'applications web ») fait environ
-                15 caractères de large en em ; à 3,1 % de la largeur d'écran
-                elle reste toujours sous les 57 % de conteneur qui lui sont
-                réservés, du iPhone SE (320 px) au grand format (430 px). Un
-                corps fixe casserait la ligne en deux sur les petits écrans. */}
+            {/* Le terme accentué reste en ligne quand aucune spécialité ne le suit. */}
+            {/* Corps fluide sous `sm` pour garder le rôle lisible sur petit écran. */}
             <p className="mt-3 text-[clamp(0.63rem,3.1vw,0.9rem)] font-medium leading-snug text-foreground/80 sm:mt-4 sm:text-[1.35rem] lg:text-[1.6rem]">
-              {t.hero.roleStrong} <span className="text-muted-foreground">{t.hero.roleAmp}</span>
-              <span className="block">
-                <span className="font-semibold text-primary">{t.hero.roleAccent}</span>{" "}
-                <span className="text-foreground/80">{t.hero.roleRest}</span>
-              </span>
+              {t.hero.roleStrong}{" "}
+              {t.hero.roleAmp && <span className="text-muted-foreground">{t.hero.roleAmp}</span>}
+              {t.hero.roleRest ? (
+                <span className="block">
+                  <span className="font-semibold text-primary">{t.hero.roleAccent}</span>{" "}
+                  <span className="text-foreground/80">{t.hero.roleRest}</span>
+                </span>
+              ) : (
+                <span className="font-semibold text-primary">{t.hero.roleAccent}</span>
+              )}
             </p>
 
             <p className="mt-3 max-w-lg text-[0.72rem] leading-relaxed text-muted-foreground sm:mt-4 sm:text-[15px]">

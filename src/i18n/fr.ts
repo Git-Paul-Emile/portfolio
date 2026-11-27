@@ -30,11 +30,11 @@ export const fr = {
     firstName: "Paul Emile",
     lastName: "PECKOUET-BINOMBO",
     roleStrong: "Développeur Full Stack",
-    roleAmp: "&",
-    roleAccent: "Architecte",
-    roleRest: "d'applications web",
+    roleAmp: "",
+    roleAccent: "Junior",
+    roleRest: "",
     description:
-      "Je conçois des solutions web et mobiles modernes, sécurisées et évolutives. J'accompagne entreprises, entrepreneurs et particuliers de la conception à la mise en production.",
+      "Vous souhaitez digitaliser une activité, créer un service, améliorer votre organisation, avoir un meilleur suivi de vos activités, ou donner vie à une idée ? Je conçois des solutions web et mobiles adaptées à vos besoins pour transformer vos projets en résultats concrets.",
     ctaWork: "Voir mes projets",
     ctaCv: "Mon cv",
     stats: {
